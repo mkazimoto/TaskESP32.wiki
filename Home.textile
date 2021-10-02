@@ -1,14 +1,15 @@
 Welcome to the TaskESP32 wiki!
 
 Example:
-<code>
+<pre><code>
 #include <TaskESP32.h>
+<br>
 class BlinkTask : public Task {
   public:
     void setup() {      
       pinMode(LED_BUILTIN, OUTPUT);
     }
-
+<br>
     void loop() {
 
       digitalWrite(LED_BUILTIN, HIGH);   
@@ -19,16 +20,16 @@ class BlinkTask : public Task {
     }    
 
 } blinkTask;
-
+<br>
 class LogTask : public Task {
   private:
     int count;
-
+<br>
   public:
     void setup() {      
       count = 0;
     }
-
+<br>
     void loop() {      
 
       count++;
@@ -37,7 +38,7 @@ class LogTask : public Task {
 
     }       
 } logTask;
-
+<br>
 void setup() {
   Serial.begin(115200);
 
@@ -49,4 +50,4 @@ void loop()
 {
 }
 
-</code>
+</code></pre>
