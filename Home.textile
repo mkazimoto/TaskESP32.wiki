@@ -3,7 +3,7 @@ Welcome to the TaskESP32 wiki!
 Example:
 <pre><code>
 #include <TaskESP32.h>
-<br>
+<p>
 class BlinkTask : public Task {
   public:
     void setup() {      
