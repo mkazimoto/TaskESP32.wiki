@@ -4,6 +4,7 @@ Example:
 <pre><code>
 #include <TaskESP32.h>
 
+
 class BlinkTask : public Task {
   public:
     void setup() {      
@@ -38,12 +39,14 @@ class LogTask : public Task {
     }       
 } logTask;
 
+
 void setup() {
   Serial.begin(115200);
 
   blinkTask.start();
   logTask.start();
 }
+
 
 void loop()
 {
