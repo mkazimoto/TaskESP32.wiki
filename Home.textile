@@ -10,26 +10,32 @@ class BlinkTask : public Task {
       pinMode(LED_BUILTIN, OUTPUT);
     }
 
-    void loop() {      
+    void loop() {
+
       digitalWrite(LED_BUILTIN, HIGH);   
       delay(1000);  
       digitalWrite(LED_BUILTIN, LOW);    
       delay(1000);  
+
     }    
+
 } blinkTask;
 
 class LogTask : public Task {
   private:
     int count;
+
   public:
     void setup() {      
       count = 0;
     }
 
     void loop() {      
+
       count++;
       Serial.println(count);
       delay(1000);  
+
     }       
 } logTask;
 
