@@ -1,10 +1,8 @@
 Welcome to the TaskESP32 wiki!
 
 Example:
-
+<pre><code>
 #include <TaskESP32.h>
-
-#define LED_BUILTIN 2
 
 class BlinkTask : public Task {
   public:
@@ -45,3 +43,5 @@ void setup() {
 void loop()
 {
 }
+
+</code></pre>
